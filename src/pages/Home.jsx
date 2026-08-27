@@ -38,7 +38,7 @@ const MODULES = [
     icon: HeartPulse,
     title: "PPG & Cardiovascular Monitoring",
     subtitle: "Continuous vitals tracking",
-    owner: "Member 3"
+    owner: "Member 3 - Hirushi Divyanjalie"
   },
   {
     icon: BellRing,

@@ -23,8 +23,8 @@ const MODULES = [
     icon: HeartPulse,
     title: "PPG & Cardiovascular Monitoring",
     description: "Continuous heart-rate and vitals tracking for early warning signs.",
-    owner: "Member 3",
-    status: "soon",
+    owner: "Hirushi Divyanjalie",
+    status: "live",
     path: "/dashboard/cardiovascular"
   },
   {

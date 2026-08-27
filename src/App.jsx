@@ -7,6 +7,7 @@ import Login from "./pages/Login.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
 import ComingSoon from "./pages/ComingSoon.jsx";
 import Analyzer from "./pages/analyzer/Analyzer.jsx";
+import Cardiovascular from "./pages/cardiovascular/Cardiovascular.jsx";
 
 export default function App() {
   const location = useLocation();
@@ -36,7 +37,7 @@ export default function App() {
               </ProtectedRoute>
             }
           />
-          <Route
+          <Route 
             path="/dashboard/environmental-risk"
             element={
               <ProtectedRoute>
@@ -48,7 +49,7 @@ export default function App() {
             path="/dashboard/cardiovascular"
             element={
               <ProtectedRoute>
-                <ComingSoon />
+                <Cardiovascular />
               </ProtectedRoute>
             }
           />
